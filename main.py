@@ -1,5 +1,4 @@
 import pygame
-import sys
 import webbrowser
 from board_utils import *
 from deadfish import DeadFish
@@ -13,7 +12,7 @@ WIDTH, HEIGHT = 1000, 600
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
 pygame.display.set_caption("DeadFish")
 
-DARK_GRAY = (30, 30, 30)
+DARK_GRAY = (30, 30, 30, 30, 40)
 BLACK = (0, 0, 0)
 BLUE = (0, 102, 204)
 LIGHT_BLUE = (100, 149, 237)
